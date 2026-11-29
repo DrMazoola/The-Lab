@@ -29,4 +29,5 @@ graph TD;
     D-->G((PulseAudio));
     D-->H((Shairport-Sync));
     D-->I((MPC));
+    D-->J((OpenAudible));
 ```
